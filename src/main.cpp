@@ -17,7 +17,7 @@
 #include "favicon.h"
 
 #define MAJOR_VERSION "1"
-#define MINOR_VERSION "0"
+#define MINOR_VERSION "1"
 
 #define DEBUG 0
 
@@ -71,9 +71,9 @@ char strVoltageTopic[51];
 char strHost[32];
 char strSwVersion[6];
 
-char strTemperature[5];
-char strHumidity[5];
-char strVoltage[5];
+char strTemperature[8];
+char strHumidity[8];
+char strVoltage[8];
 
 const char *PARAM_SSID = "ssid";
 const char *PARAM_PASS = "password";

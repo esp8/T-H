@@ -1,0 +1,4 @@
+v1.0
+ - First version
+v1.1
+ - fix: no temperature when humidity 100%
